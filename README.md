@@ -18,7 +18,7 @@
 
 > [!NOTE]
 > This is a free sample of a larger commercially licensed dataset. Need the full dataset or a custom collection?
-> [Get the full dataset](https://depositphotos.com/ai-training-data/image-datasets/?utm_source=github&utm_medium=dataset_sample&utm_campaign=face-full-body-multiview-dataset-sample) or contact us at aidatasets@depositphotos.com.
+> [Get the full dataset](https://depositphotos.com/ai-training-data/image-datasets/?utm_source=github&utm_medium=dataset_sample&utm_campaign=face-full-body-multiview-dataset-sample) or contact us at datasets@vista.com.
 
 ## Overview
 

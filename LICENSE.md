@@ -8,5 +8,5 @@ Any use of the images or metadata beyond reviewing this sample, including traini
 
 To license this dataset at full scale or request a custom collection:
 
-- Email: aidatasets@depositphotos.com
+- Email: datasets@vista.com
 - Learn more: https://depositphotos.com/ai-training-data.html
