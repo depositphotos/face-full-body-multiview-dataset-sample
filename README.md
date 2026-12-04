@@ -1,20 +1,4 @@
-<!--
-  DATASET CARD TEMPLATE. Replace every {{PLACEHOLDER}} below, then DELETE THIS COMMENT BEFORE PUBLISHING.
-
-  Placeholders:
-    {{OVERVIEW}}        2-3 sentences: what is in the sample
-    {{USE_CASES}}       Bullet list of model tasks / use cases
-    {{SUBFOLDER_1}}, {{SUBFOLDER_2}}            Names of subfolders inside data/ (add or remove lines as needed)
-    {{SUBFOLDER_1_DESC}}, {{SUBFOLDER_2_DESC}}  One-line description of each subfolder
-    {{FILE_COUNT}}      Total number of image files in data/
-    {{TOTAL_SIZE}}      Total size of data/, e.g. 120 MB
-    {{HF_URL}}          Hugging Face dataset URL
-    {{KAGGLE_URL}}      Kaggle dataset URL
-
-  Rule: delete this comment before publishing.
--->
-
-# DepositPhotos Matched Face & Full-Body Multi-View Dataset (Sample)
+# DepositPhotos Portrait & Full-Body Images Dataset (Sample)
 
 > [!NOTE]
 > This is a free sample of a larger commercially licensed dataset. Need the full dataset or a custom collection?
@@ -22,13 +6,17 @@
 
 ## Overview
 
-{{OVERVIEW}}
+A curated sample of 1,100 high-resolution portrait and full-body photos of people from the DepositPhotos library, with diverse subjects, poses, compositions, lighting and clothing. Every image is an original JPEG, from 1514×1633 px up to 11000×8688 px, and comes with the description, keywords and dimensions from the DepositPhotos catalogue.
 
 All assets are reviewed by DepositPhotos moderation.
 
 **Use cases:**
 
-{{USE_CASES}}
+- Person detection and image classification
+- Human pose estimation
+- Image captioning and image-to-text models
+- Text-to-image and other generative models of people
+- Vision-language model training and evaluation
 
 ## Dataset structure
 
@@ -38,12 +26,11 @@ All assets are reviewed by DepositPhotos moderation.
 ├── LICENSE.md
 ├── metadata.csv
 └── data/
-    ├── {{SUBFOLDER_1}}/    # {{SUBFOLDER_1_DESC}}
-    └── {{SUBFOLDER_2}}/    # {{SUBFOLDER_2_DESC}}
+    └── <deposit_item_id>.jpg    # 1,100 portrait and full-body photos
 ```
 
-- Number of files: {{FILE_COUNT}}
-- Total size: {{TOTAL_SIZE}}
+- Number of files: 1,100
+- Total size: 12.3 GB
 
 ## Metadata fields
 
@@ -51,12 +38,12 @@ All assets are reviewed by DepositPhotos moderation.
 
 | Column | Description |
 |---|---|
-| `file_name` | Path to the image relative to `metadata.csv`, e.g. `data/{{SUBFOLDER_1}}/123456789.jpg` |
+| `file_name` | Path to the image relative to `metadata.csv`, e.g. `data/123456789.jpg` |
 | `deposit_item_id` | DepositPhotos item ID |
 | `description` | Item description |
-| `title` | Item title |
+| `title` | Item title (empty for many items) |
 | `keywords` | Keywords describing the item |
-| `type` | Item type (e.g. photo) |
+| `type` | Item type: `photo` or `illustration` |
 | `height` | Image height in pixels |
 | `width` | Image width in pixels |
 | `extension` | File extension, e.g. `jpg` |
@@ -92,8 +79,7 @@ print(ds["train"][0])
 
 ## Also available on
 
-- Hugging Face: {{HF_URL}}
-- Kaggle: {{KAGGLE_URL}}
+- Hugging Face: https://huggingface.co/datasets/Depositphotos/Portrait_n_Fullbody_images
 
 ## License
 
